@@ -87,7 +87,7 @@ jobs:
           run: |
             git config user.email "${{ secrets.email}}"
             git config user.name "nyilinhtut"
-            git add helm/go-web-app-charts/values.yaml
+            git add helm/app/values.yaml
             git commit -m "Update tag in Helm chart"
             git push
 
